@@ -8,6 +8,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 - Updated dependencies, including i18next 27 and react-i18next 18.
+- Gallery images are now WebP, about 1.6 MB in total instead of 6.8 MB.
 
 ## [1.1.1] - 2026-12-05
 

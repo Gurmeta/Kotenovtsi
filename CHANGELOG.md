@@ -6,6 +6,9 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+- Updated the animation library to framer-motion 15.
+
 ## [1.1.1] - 2026-12-05
 
 ### Fixed

@@ -6,6 +6,9 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+- Updated dependencies, including i18next 27 and react-i18next 18.
+
 ## [1.1.1] - 2026-12-05
 
 ### Fixed
